@@ -1,0 +1,17 @@
+#spring:
+#  profiles:
+#    active: dev
+#
+
+#looging:
+#  level:
+#    net:
+#      enginnneringdigest:
+#        journalApp : DEBUG
+
+
+looging:
+  level:
+    net:
+      enginneringdigest:
+        journal : DEBUG
